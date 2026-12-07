@@ -23,7 +23,7 @@ To develop a 3D obstacle-chase game using the Unity game engine and implement au
 ```  
 ### Program:
 
-1.PlayerController.cs (Attach to Player)
+#### 1.PlayerController.cs (Attach to Player)
 ```
 using UnityEngine;
 
@@ -47,7 +47,7 @@ public class PlayerController : MonoBehaviour
     }
 }
 ```
-2. EnemyAI.cs (Attach to Enemy)
+#### 2. EnemyAI.cs (Attach to Enemy)
 ```
 
 using UnityEngine;
